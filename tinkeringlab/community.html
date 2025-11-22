@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Community Forum — Women's Safety Portal</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="community.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-icon">⚡</span>
+      <a href="#" class="brand-text">Women's Safety Portal</a>
+    </div>
+    <nav class="navlinks">
+      <a href="#">Home</a>
+      <a href="#">Locate Police</a>
+      <a href="#" class="active">Community</a>
+      <a href="#">Profile</a>
+      <button class="btn primary small">Sign In</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="create-post card">
+      <h2>Create a post</h2>
+      <form id="createPostForm" class="post-form">
+        <input type="text" name="title" placeholder="Post title" required>
+        <textarea name="content" placeholder="Share your experience, ask for help..." rows="5" required></textarea>
+
+        <div class="row-between">
+          <label class="inline">
+            <input type="checkbox" name="anonymous" checked>
+            Post anonymously
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Post</button>
+            <button type="button" class="btn outline">Clear</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="recent-posts">
+      <h2>Recent posts</h2>
+
+      <!-- Post Card 1 -->
+      <article class="post card">
+        <div class="post-head">
+          <div>
+            <h3 class="post-title">Need legal advice for workplace harassment</h3>
+            <div class="meta">
+              <span class="author">Anonymous</span>
+              <span class="dot">•</span>
+              <span class="time">Oct 17, 2025 · 10:44</span>
+            </div>
+          </div>
+          <div class="post-actions">
+            <button class="link-btn like">❤️ 12</button>
+            <button class="link-btn small">Flag</button>
+          </div>
+        </div>
+
+        <p class="post-body">I've been facing constant harassment at my workplace. I want to know how to document evidence and where to get legal help for filing a complaint.</p>
+
+        <div class="post-footer">
+          <button class="link-btn toggle-comments">Comments (3)</button>
+          <button class="link-btn">Share</button>
+          <button class="link-btn danger">Report</button>
+        </div>
+
+        <div class="comments" aria-hidden="true">
+          <div class="comment">
+            <div class="comment-meta"><span class="comment-author">Survivor123</span> <span class="dot">•</span> <span class="time">Oct 17, 2025</span></div>
+            <div class="comment-body">Please keep copies of emails and record dates. NGOs can help with documentation.</div>
+            <div class="comment-actions"><button class="link-btn small">Delete</button></div>
+          </div>
+
+          <div class="comment">
+            <div class="comment-meta"><span class="comment-author">Anonymous</span> <span class="dot">•</span> <span class="time">Oct 16, 2025</span></div>
+            <div class="comment-body">Contact the women's cell at your local police station first.</div>
+          </div>
+
+          <form class="comment-form">
+            <textarea rows="2" placeholder="Write a comment..."></textarea>
+            <div class="row-between">
+              <label class="inline"><input type="checkbox"> Comment anonymously</label>
+              <button class="btn primary">Comment</button>
+            </div>
+          </form>
+        </div>
+      </article>
+
+      <!-- Post Card 2 -->
+      <article class="post card">
+        <div class="post-head">
+          <div>
+            <h3 class="post-title">Has anyone used legal aid for FIR filing?</h3>
+            <div class="meta">
+              <span class="author">Ritu Sharma</span>
+              <span class="dot">•</span>
+              <span class="time">Oct 16, 2025 · 18:22</span>
+            </div>
+          </div>
+          <div class="post-actions">
+            <button class="link-btn like">❤️ 7</button>
+            <button class="link-btn small">Flag</button>
+          </div>
+        </div>
+
+        <p class="post-body">I visited a local police station but they told me to come tomorrow. Is there a way to get free legal aid to ensure FIR gets registered?</p>
+
+        <div class="post-footer">
+          <button class="link-btn toggle-comments">Comments (1)</button>
+          <button class="link-btn">Share</button>
+        </div>
+
+        <div class="comments" aria-hidden="true">
+          <div class="comment">
+            <div class="comment-meta"><span class="comment-author">LawHelpNGO</span> <span class="dot">•</span> <span class="time">Oct 16, 2025</span></div>
+            <div class="comment-body">Yes — many NGOs offer accompaniment and legal notices. DM for contacts.</div>
+          </div>
+
+          <form class="comment-form">
+            <textarea rows="2" placeholder="Write a comment..."></textarea>
+            <div class="row-between">
+              <label class="inline"><input type="checkbox"> Comment anonymously</label>
+              <button class="btn primary">Comment</button>
+            </div>
+          </form>
+        </div>
+      </article>
+
+      <!-- Add more post cards as needed -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Women's Safety Portal — A safe space for support and resources</small>
+    </div>
+  </footer>
+</body>
+</html>
